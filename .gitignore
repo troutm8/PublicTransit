@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# generated GTFS data (run `npm run build:gtfs` to regenerate)
+data/*.sqlite
+data/*.zip
+public/stops.json
+
+# secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# editor / OS
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+*.log

@@ -1,0 +1,17 @@
+{
+  "comment": "Config for the Node-side build tooling (vite.config.ts, scripts/). These run through esbuild/tsx and are not part of the app typecheck; this file exists for editor tooling.",
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "strict": true,
+    "types": ["node"]
+  },
+  "include": ["vite.config.ts", "scripts/**/*.ts"]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "publictransit",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Personal Bay Area transit app (Caltrain, BART, VTA, Muni) powered by the 511 GTFS feed",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "build:gtfs": "tsx scripts/build-gtfs.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "maplibre-gl": "^4.7.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.5",
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "adm-zip": "^0.5.16",
+    "better-sqlite3": "^11.5.0",
+    "csv-parse": "^5.5.6",
+    "gtfs-realtime-bindings": "^1.1.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10",
+    "vite-plugin-pwa": "^0.20.5"
+  }
+}
